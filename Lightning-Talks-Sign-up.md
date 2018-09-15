@@ -4,3 +4,7 @@ This page should be used to propose lightning talks for Strange Loop 2018. This 
 
  * **Title** by **speaker** - Description (short)
  * **History, Condensed** by [**@ **](https://github.com/???) - A short introduction to it all...
+
+---
+
+* **Alda: a music programming language with a functional backbone** by [**@dave_yarwood**](https://twitter.com/dave_yarwood) - A bite-size excerpt of a talk I gave recently at Compose::Melbourne about Alda, a music composition programming language that I created in 2012. Alda allows you to express a musical score using a concise, beginner-friendly markup, but also offers the ability to generate your score by writing Clojure code alongside the markup. In this lightning talk version, I skip to the fun bits at the end of the talk and show you a few examples of how I compose music with Alda by using functional programming techniques.
