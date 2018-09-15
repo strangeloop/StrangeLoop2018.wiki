@@ -11,4 +11,4 @@ This page should be used to propose lightning talks for Strange Loop 2018. This 
 
  * **Life in ClojureScript** by [**@quoll**](https://github.com/quoll) - A whirlwind demonstration of linear algebra and SVG, to answer the question so many people ask of ClojureScript: "That's nice, but what can I do with it?" Based on the APL demonstration of the same name, but this one is done with a live REPL in a browser.
 
- * **Resuming control flow on the server** by [**@lincolnq**] - How my company uses Python3 to solve a classic undergraduate programming languages problem: a nice way to gather user input step by step within a stateless HTTP server.
+ * **Resuming control flow on the server** by [**@lincolnq**](https://lincolnquirk.com) - How my company uses Python3 to solve a classic undergraduate programming languages problem: a nice way to gather user input step by step within a stateless HTTP server.
