@@ -26,7 +26,7 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 
 ### BYOD: Data Wrangling Horror Stories and Lessons
 
-* __Hosted by:__ Angel D'az / [@angeld_az](twitter.com/angeld_az)
+* __Hosted by:__ Angel D'az / [@angeld_az](https://twitter.com/angeld_az)
 * __Description:__ 50% of data work is data wrangling and the other 50% is complaining about data wrangling. Let's bring together our dirty datasets and/or scripts dealing with hard-to-deal-with data. Hopefully, we can draw from these experiences and impart lessons on what we've learned along the way.
 * __Interest__: add your Twitter ID or name if interested in this talk
 
