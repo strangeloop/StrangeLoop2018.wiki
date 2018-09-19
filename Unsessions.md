@@ -24,4 +24,9 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 * __Description:__ With Raspberry PI, Arduino, and other affordable devices becoming available it's super easy to build things that make noises, move things, or keep track of the outside world! In this space we can show off things we've made, want to make, or ask questions about how to get started. No physics/electronics/soldering skills required!
 * __Interest__: add your Twitter ID or name if interested in this talk
 
+### BYOD: Data Wrangling Horror Stories and Lessons
+
+* __Hosted by:__ Angel D'az / [twitter.com/angeld_az](@angeld_az)
+* __Description:__ 50% of data work is data wrangling and the other 50% is complaining about data wrangling. Let's bring together our dirty datasets and/or scripts dealing with hard-to-deal-with data. Hopefully, we can draw from these experiences and impart lessons on what we've learned along the way.
+* __Interest__: add your Twitter ID or name if interested in this talk
 
