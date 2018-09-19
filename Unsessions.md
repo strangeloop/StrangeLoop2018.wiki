@@ -6,7 +6,7 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 
 <a name="anchor_name"/>
 
-### Template talk - copy this section and modify
+### Proposed talk template - copy this section and modify
 
 * __Hosted by:__ your name / twitter
 * __Description:__ short description of what this is about
