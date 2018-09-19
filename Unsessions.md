@@ -12,3 +12,10 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 * __Description:__ short description of what this is about
 * __Interest__: add your Twitter ID or name if interested in this talk
 
+### Web development in Haskell
+
+* __Hosted by:__ Libby Horacek / @horrorcheck
+* __Description:__ Do you make websites or web apps with Haskell? What tools, libraries, and/or frameworks do you use? What is your deployment pipeline? What do you like and dislike about working with Haskell for web development? Let's talk about the challenges we run into and how to solve them.
+* __Interest__: add your Twitter ID or name if interested in this talk
+
+
