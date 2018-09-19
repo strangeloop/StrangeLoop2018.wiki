@@ -18,10 +18,10 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 * __Description:__ Do you make websites or web apps with Haskell? What tools, libraries, and/or frameworks do you use? What is your deployment pipeline? What do you like and dislike about working with Haskell for web development? Let's talk about the challenges we run into and how to solve them.
 * __Interest__: add your Twitter ID or name if interested in this talk
 
-### Microcontroller/Embedded Programming Chat Show and Tell
+### Microcontroller/Embedded Programming Chat & Show and Tell
 
 * __Hosted by:__ David Sutton / @zzsnzmn
 * __Description:__ With Raspberry PI, Arduino, and other affordable devices becoming available it's super easy to build things that make noises, move things, or keep track of the outside world! In this space we can show off things we've made, want to make, or ask questions about how to get started. No physics/electronics/soldering skills required!
-* __Interest__: @loooorenanicole
+* __Interest__: add your Twitter ID or name if interested in this talk
 
 
