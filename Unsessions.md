@@ -22,6 +22,6 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 
 * __Hosted by:__ David Sutton / @zzsnzmn
 * __Description:__ With Raspberry PI, Arduino, and other affordable devices becoming available it's super easy to build things that make noises, move things, or keep track of the outside world! In this space we can show off things we've made, want to make, or ask questions about how to get started. No physics/electronics/soldering skills required!
-* __Interest__: add your Twitter ID or name if interested in this talk
+* __Interest__: @loooorenanicole
 
 
