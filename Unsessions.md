@@ -16,7 +16,7 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 
 * __Hosted by:__ Libby Horacek / @horrorcheck
 * __Description:__ Do you make websites or web apps with Haskell? What tools, libraries, and/or frameworks do you use? What is your deployment pipeline? What do you like and dislike about working with Haskell for web development? Let's talk about the challenges we run into and how to solve them.
-* __Interest__: add your Twitter ID or name if interested in this talk
+* __Interest__: [@yjkogan](https://twitter.com/yjkogan)
 
 ### Microcontroller/Embedded Programming Chat & Show and Tell
 
@@ -28,5 +28,5 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 
 * __Hosted by:__ Lorena Mesa and Angel D'az / [@loooorenanicole](https://twitter.com/lorenanicole) [@angeld_az](https://twitter.com/angeld_az) 
 * __Description:__ 50% of data work is data wrangling and the other 50% is complaining about data wrangling. Let's bring together our dirty datasets and/or scripts dealing with hard-to-deal-with data. Hopefully, we can draw from these experiences and impart lessons on what we've learned along the way.
-* __Interest__: add your Twitter ID or name if interested in this talk
+* __Interest__: [@yjkogan](https://twitter.com/yjkogan)
 
