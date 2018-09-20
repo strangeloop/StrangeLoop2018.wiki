@@ -24,3 +24,7 @@ This page should be used to propose lightning talks for Strange Loop 2018. This 
 * **Become a better programmer by memorizing a shuffled deck of cards!** By [@BeccaTmac](https://twitter.com/BeccaTmac) - I found that memorizing a shuffled deck of cards was a good exercise to focus my mind. I swear I’m no prodigy and I don’t have a photographic memory. I can do it and so can you! 💪 I will explain the three step process I used and then take you through a short demo.
 
 * **A Letter From Ned Ludd** by [**@angusiguess**](https://twitter.com/angusiguess) - When we think of the word Luddite we usually think of uncritical opposition to technology. The history is quite a bit more interesting than that, and I intend to capture a small slice of it, adding some context to questions we have today about automation, labor, and the role of technology in human life.
+
+* ** A worker-run and worker-owned tech company ** by [**Libby Horacek**](https://twitter.com/horrorcheck) - 
+I work at a worker-run software company that’s becoming a worker-owned cooperative. 
+I’ll talk a bit about practices we’ve developed around being worker-run and what it will mean to be worker-owned. I’ll finish by offering some advice and resources on starting a tech worker cooperative.
