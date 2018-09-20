@@ -57,7 +57,7 @@ These places are close and look like they have some reasonable vegan options:
 * [Alpha Brewing Company](http://www.alphabrewingcompany.com/) - A FEW BLOCKS AWAY: 1409 Washington Ave
 * [Side Project Brewing](http://www.thesideprojectcellar.com/) - Requires a drive out to Maplewood, but known as one of the best breweries in the country. (no food)
 * [Earthbound Beer](http://www.earthboundbeer.com/) - 2724 Cherokee Street - Specializing in weird beers. Just opened in a new larger space.
-
+* [Brick River Cider Co.](https://brickrivercider.com/) - 2000 Washington Avenue - Cider, not far from Union Station
 
 ## Within a mile of the Union Station Hotel and Peabody Opera House
 
