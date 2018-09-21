@@ -29,3 +29,9 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 * __Hosted by:__ Lorena Mesa and Angel D'az / [@loooorenanicole](https://twitter.com/lorenanicole) [@angeld_az](https://twitter.com/angeld_az) 
 * __Description:__ 50% of data work is data wrangling and the other 50% is complaining about data wrangling. Let's bring together our dirty datasets and/or scripts dealing with hard-to-deal-with data. Hopefully, we can draw from these experiences and impart lessons on what we've learned along the way.
 * __Interest__: [@yjkogan](https://twitter.com/yjkogan)
+
+### Juggle Party
+
+* __Hosted by:__ Hillel Wayne / [@hillelogram](https://twitter.com/Hillelogram)
+* __Description:__ Throw stuff in the air and catch it again. Other circus arts (poi, contact, staff, etc) welcome!
+* __Interest:__ 
