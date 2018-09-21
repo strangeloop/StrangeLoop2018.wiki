@@ -30,3 +30,5 @@ I work at a worker-run software company that’s becoming a worker-owned coopera
 I’ll talk a bit about practices we’ve developed around being worker-run and what it will mean to be worker-owned. I’ll finish by offering some advice and resources on starting a tech worker cooperative.
 
 * **What Programmers Can Learn From Jugglers** by [**Hillel Wayne**](https://twitter.com/hillelogram) - Thirty years ago jugglers discovered Siteswap, turning the art inside-out. This talk will cover how Siteswap works, why it's so important, and the lessons we can extract to improve our software. There may be juggling.
+
+* **Programming with live values** by [**Paul Biggar**](https://twitter.com/paulbiggar) - An underappreciated challenge in programming is how hard it is to know what a thing is. We code far away from our production environments, and rarely know - given a variable - what that variable can be in real life. I'll show some of our experiments around building production values into an editor, and how that changes how we code.
