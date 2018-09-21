@@ -32,3 +32,5 @@ I’ll talk a bit about practices we’ve developed around being worker-run and 
 * **What Programmers Can Learn From Jugglers** by [**Hillel Wayne**](https://twitter.com/hillelogram) - Thirty years ago jugglers discovered Siteswap, turning the art inside-out. This talk will cover how Siteswap works, why it's so important, and the lessons we can extract to improve our software. There may be juggling.
 
 * **Programming with live values** by [**Paul Biggar**](https://twitter.com/paulbiggar) - An underappreciated challenge in programming is how hard it is to know what a thing is. We code far away from our production environments, and rarely know - given a variable - what that variable can be in real life. I'll show some of our experiments around building production values into an editor, and how that changes how we code.
+
+* **Coding a Numbers Station** by [**Scott Fradkin**](https://twitter.com/sfradkin) - Using TidalCycles, a live coding language for music, let's code a numbers station generator so that we can send mysterious encrypted messages out into the internet.
