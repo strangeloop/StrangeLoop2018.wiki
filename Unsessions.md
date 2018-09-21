@@ -35,3 +35,9 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 * __Hosted by:__ Hillel Wayne / [@hillelogram](https://twitter.com/Hillelogram)
 * __Description:__ Throw stuff in the air and catch it again. Other circus arts (poi, contact, staff, etc) welcome!
 * __Interest:__ 
+
+### Live Coding Music with TidalCycles
+
+* __Hosted by:__ Scott Fradkin / [@sfradkin](https://twitter.com/sfradkin)
+* __Description:__ An introduction to the TidalCycles live coding language for music. This is a Haskell based language that is all about patterns. No Haskell or music experience needed to learn, just an interest in making noise!
+* __Interest:__ 
