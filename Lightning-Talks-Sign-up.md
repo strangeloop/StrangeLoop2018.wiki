@@ -28,3 +28,5 @@ This page should be used to propose lightning talks for Strange Loop 2018. This 
 * **A worker-run and worker-owned tech company** by [**Libby Horacek**](https://twitter.com/horrorcheck) - 
 I work at a worker-run software company that’s becoming a worker-owned cooperative. 
 I’ll talk a bit about practices we’ve developed around being worker-run and what it will mean to be worker-owned. I’ll finish by offering some advice and resources on starting a tech worker cooperative.
+
+* **What Programmers Can Learn From Jugglers** by [**Hillel Wayne**](https://twitter.com/hillelogram) - Thirty years ago jugglers discovered Siteswap, turning the art inside-out. This talk will cover how Siteswap works, why it's so important, and the lessons we can extract to improve our software. There may be juggling.
