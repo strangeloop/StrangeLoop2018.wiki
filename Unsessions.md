@@ -16,7 +16,7 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 
 * __Hosted by:__ Libby Horacek / @horrorcheck
 * __Description:__ Do you make websites or web apps with Haskell? What tools, libraries, and/or frameworks do you use? What is your deployment pipeline? What do you like and dislike about working with Haskell for web development? Let's talk about the challenges we run into and how to solve them.
-* __Interest__: [@yjkogan](https://twitter.com/yjkogan) [@lorcanmcdonald](https://twitter.com/lorcanmcdonald) [@cyberglot](https://twitter.com/cyberglot) [@robertjlooby](https://twitter.com/robertjlooby)
+* __Interest__: [@yjkogan](https://twitter.com/yjkogan) [@lorcanmcdonald](https://twitter.com/lorcanmcdonald) [@cyberglot](https://twitter.com/cyberglot) [@robertjlooby](https://twitter.com/robertjlooby) [@dbp__](https://twitter.com/dbp__)
 
 ### Microcontroller/Embedded Programming Chat & Show and Tell
 
