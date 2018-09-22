@@ -59,7 +59,7 @@ These places are close and look like they have some reasonable vegan options:
 * [Earthbound Beer](http://www.earthboundbeer.com/) - 2724 Cherokee Street - Specializing in weird beers. Just opened in a new larger space.
 * [Brick River Cider Co.](https://brickrivercider.com/) - 2000 Washington Avenue - Cider, not far from Union Station
 
-## Within a mile of the Union Station Hotel and Peabody Opera House
+## Within a mile of the Union Station Hotel and Stifel Theatre
 
 * Small Batch 3001 Locust St, St. Louis, MO 63103
 
