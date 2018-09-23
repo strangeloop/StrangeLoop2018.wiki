@@ -34,7 +34,7 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 
 * __Hosted by:__ Hillel Wayne / [@hillelogram](https://twitter.com/Hillelogram)
 * __Description:__ Throw stuff in the air and catch it again. Other circus arts (poi, contact, staff, etc) welcome!
-* __Interest:__ 
+* __Interest:__ [@cdepillabout](https://twitter.com/cdepillabout)
 
 ### Live Coding Music with TidalCycles
 
