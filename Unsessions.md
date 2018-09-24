@@ -40,13 +40,13 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 
 * __Hosted by:__ Scott Fradkin / [@sfradkin](https://twitter.com/sfradkin)
 * __Description:__ An introduction to the TidalCycles live coding language for music. This is a Haskell based language that is all about patterns. No Haskell or music experience needed to learn, just an interest in making noise!
-* __Interest:__ [@zzsnzmn](https://twitter.com/zzsnzmn) [@runarorama](https://twitter.com/runarorama) [@masonoise](https://twitter.com/masonoise)
+* __Interest:__ [@zzsnzmn](https://twitter.com/zzsnzmn) [@runarorama](https://twitter.com/runarorama) [@masonoise](https://twitter.com/masonoise) [@dave_yarwood]
 
 ### Future of Programming Environments
 
 * __Hosted by:__ Geoffrey Litt / [@geoffreylitt](https://twitter.com/geoffreylitt)
 * __Description:__ If you're inspired by Bret Victor's essay [Learnable Programming](http://worrydream.com/LearnableProgramming/), this meetup is for you! Let's casually chat about better user interfaces and tools for making programming more productive and enjoyable.
-* __Interest__: [@runarorama](https://twitter.com/runarorama) [@adilakhter](http://twitter.com/adilakhter) @nevinera
+* __Interest__: [@runarorama](https://twitter.com/runarorama) [@adilakhter](http://twitter.com/adilakhter) @nevinera [@dave_yarwood]
 
 <a name="unison"/>
 
@@ -55,4 +55,8 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 * __Hosted by:__ Rúnar Bjarnason / [@runarorama](https://twitter.com/runarorama)
 * __Description:__ Unison is a new purely functional programming language, currently under development. Unison treats any pool of networked machines as if they formed a single supercomputer, and lets you program this supercomputer simply and directly. This talk will introduce the Unison language, its type system, runtime, and developer experience, as well as the core ideas that make Unison unique.
 * __More information:__ [http://unisonweb.org](http://unisonweb.org)
-* __Interest:__ [@aryairani](https://twitter.com/aryairani) [@pchiusano](https://twitter.com/pchiusano) [@adilakhter](http://twitter.com/adilakhter) [@jimmyhmiller](https://github.com/jimmyhmiller)
+* __Interest:__ [@aryairani](https://twitter.com/aryairani) [@pchiusano](https://twitter.com/pchiusano) [@adilakhter](http://twitter.com/adilakhter) [@jimmyhmiller](https://github.com/jimmyhmiller) [@dave_yarwood]
+
+
+
+[@dave_yarwood]: https://twitter.com/dave_yarwood
