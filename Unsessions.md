@@ -1,3 +1,5 @@
+# **SUBMISSIONS ARE NOW CLOSED!** 
+
 This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursday night, we have rooms available for you to meet with others with similar interests - please suggest topics here and we'll take the ones with the most interest!
 
 * When: Thursday Sept 27th, 7-10 pm (in 60 min slots)
@@ -67,3 +69,5 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 
 [@dave_yarwood]: https://twitter.com/dave_yarwood
 [@runsascoded]: https://twitter.com/runsascoded
+
+# **SUBMISSIONS ARE NOW CLOSED!** 
