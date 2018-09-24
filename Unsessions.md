@@ -28,7 +28,7 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 
 * __Hosted by:__ Lorena Mesa and Angel D'az / [@loooorenanicole](https://twitter.com/lorenanicole) [@angeld_az](https://twitter.com/angeld_az) 
 * __Description:__ 50% of data work is data wrangling and the other 50% is complaining about data wrangling. Let's bring together our dirty datasets and/or scripts dealing with hard-to-deal-with data. Hopefully, we can draw from these experiences and impart lessons on what we've learned along the way.
-* __Interest__: [@yjkogan](https://twitter.com/yjkogan) [@marylvv](https://twitter.com/MaryLvV)
+* __Interest__: [@yjkogan](https://twitter.com/yjkogan) [@marylvv](https://twitter.com/MaryLvV) [@adilakhter](http://twitter.com/adilakhter)
 
 ### Juggle Party
 
@@ -46,7 +46,7 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 
 * __Hosted by:__ Geoffrey Litt / [@geoffreylitt](https://twitter.com/geoffreylitt)
 * __Description:__ If you're inspired by Bret Victor's essay [Learnable Programming](http://worrydream.com/LearnableProgramming/), this meetup is for you! Let's casually chat about better user interfaces and tools for making programming more productive and enjoyable.
-* __Interest__: [@runarorama](https://twitter.com/runarorama)
+* __Interest__: [@runarorama](https://twitter.com/runarorama) [@adilakhter](http://twitter.com/adilakhter)
 
 <a name="unison"/>
 
