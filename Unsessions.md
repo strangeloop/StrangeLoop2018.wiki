@@ -16,13 +16,13 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 
 * __Hosted by:__ Libby Horacek / @horrorcheck
 * __Description:__ Do you make websites or web apps with Haskell? What tools, libraries, and/or frameworks do you use? What is your deployment pipeline? What do you like and dislike about working with Haskell for web development? Let's talk about the challenges we run into and how to solve them.
-* __Interest__: [@yjkogan](https://twitter.com/yjkogan) [@lorcanmcdonald](https://twitter.com/lorcanmcdonald) [@cyberglot](https://twitter.com/cyberglot) [@robertjlooby](https://twitter.com/robertjlooby) [@dbp__](https://twitter.com/dbp__) [@cdepillabout](https://twitter.com/cdepillabout)
+* __Interest__: [@yjkogan](https://twitter.com/yjkogan) [@lorcanmcdonald](https://twitter.com/lorcanmcdonald) [@cyberglot](https://twitter.com/cyberglot) [@robertjlooby](https://twitter.com/robertjlooby) [@dbp__](https://twitter.com/dbp__) [@cdepillabout](https://twitter.com/cdepillabout) [@dshennen](https://www.linkedin.com/in/dshennen/)
 
 ### Microcontroller/Embedded Programming Chat & Show and Tell
 
 * __Hosted by:__ David Sutton / @zzsnzmn
 * __Description:__ With Raspberry PI, Arduino, and other affordable devices becoming available it's super easy to build things that make noises, move things, or keep track of the outside world! In this space we can show off things we've made, want to make, or ask questions about how to get started. No physics/electronics/soldering skills required!
-* __Interest__: [@loooorenanicole](https://twitter.com/lorenanicole)
+* __Interest__: [@loooorenanicole](https://twitter.com/lorenanicole) [@dshennen](https://www.linkedin.com/in/dshennen/)
 
 ### BYOD: Data Wrangling Horror Stories and Lessons
 
