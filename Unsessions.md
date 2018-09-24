@@ -40,13 +40,13 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 
 * __Hosted by:__ Scott Fradkin / [@sfradkin](https://twitter.com/sfradkin)
 * __Description:__ An introduction to the TidalCycles live coding language for music. This is a Haskell based language that is all about patterns. No Haskell or music experience needed to learn, just an interest in making noise!
-* __Interest:__ [@zzsnzmn]((https://twitter.com/zzsnzmn)
+* __Interest:__ [@zzsnzmn](https://twitter.com/zzsnzmn) [@runarorama](https://twitter.com/runarorama)
 
 ### Future of Programming Environments
 
 * __Hosted by:__ Geoffrey Litt / [@geoffreylitt](https://twitter.com/geoffreylitt)
 * __Description:__ If you're inspired by Bret Victor's essay [Learnable Programming](http://worrydream.com/LearnableProgramming/), this meetup is for you! Let's casually chat about better user interfaces and tools for making programming more productive and enjoyable.
-* __Interest__:
+* __Interest__: [@runarorama](https://twitter.com/runarorama)
 
 <a name="unison"/>
 
