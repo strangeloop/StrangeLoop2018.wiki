@@ -57,6 +57,12 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 * __More information:__ [http://unisonweb.org](http://unisonweb.org)
 * __Interest:__ [@aryairani](https://twitter.com/aryairani) [@pchiusano](https://twitter.com/pchiusano) [@adilakhter](http://twitter.com/adilakhter) [@jimmyhmiller](https://github.com/jimmyhmiller) [@dave_yarwood]
 
+<a name="lispers"/>
 
+### Lispers
+
+* __Hosted by:__ Dave Yarwood / [@dave_yarwood]
+* __Description:__ An unstructured hangout for anyone who programs in Lisp languages (Common Lisp, Scheme, Clojure, Racket, etc.) for fun and/or profit.
+* __Interest:__ [@dave_yarwood]
 
 [@dave_yarwood]: https://twitter.com/dave_yarwood
