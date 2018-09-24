@@ -49,6 +49,7 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 * __Interest__:
 
 <a name="unison"/>
+
 ### Unison: Programming the Global Supercomputer
 
 * __Hosted by:__ Rúnar Bjarnason / [@runarorama](https://twitter.com/runarorama)
