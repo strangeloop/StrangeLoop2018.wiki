@@ -47,3 +47,10 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 * __Hosted by:__ Geoffrey Litt / [@geoffreylitt](https://twitter.com/geoffreylitt)
 * __Description:__ If you're inspired by Bret Victor's essay [Learnable Programming](http://worrydream.com/LearnableProgramming/), this meetup is for you! Let's casually chat about better user interfaces and tools for making programming more productive and enjoyable.
 * __Interest__:
+
+<a name="unison"/>
+### Unison: Programming the Global Supercomputer
+
+* __Hosted by:__ Rúnar Bjarnason / [@runarorama](https://twitter.com/runarorama)
+* __Description:__ Unison is a new purely functional programming language, currently under development. Unison treats any pool of networked machines as if they formed a single supercomputer, and lets you program this supercomputer simply and directly. This talk will introduce the Unison language, its type system, runtime, and developer experience, as well as the core ideas that make Unison unique.
+* __Interest:__
