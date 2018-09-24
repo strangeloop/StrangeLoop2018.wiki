@@ -55,4 +55,4 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 * __Hosted by:__ Rúnar Bjarnason / [@runarorama](https://twitter.com/runarorama)
 * __Description:__ Unison is a new purely functional programming language, currently under development. Unison treats any pool of networked machines as if they formed a single supercomputer, and lets you program this supercomputer simply and directly. This talk will introduce the Unison language, its type system, runtime, and developer experience, as well as the core ideas that make Unison unique.
 * __More information:__ [http://unisonweb.org](http://unisonweb.org)
-* __Interest:__ [@aryairani](https://twitter.com/aryairani) [@pchiusano](https://twitter.com/pchiusano) [@adilakhter](http://twitter.com/adilakhter)
+* __Interest:__ [@aryairani](https://twitter.com/aryairani) [@pchiusano](https://twitter.com/pchiusano) [@adilakhter](http://twitter.com/adilakhter) [@jimmyhmiller](https://github.com/jimmyhmiller)
