@@ -40,7 +40,7 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 
 * __Hosted by:__ Scott Fradkin / [@sfradkin](https://twitter.com/sfradkin)
 * __Description:__ An introduction to the TidalCycles live coding language for music. This is a Haskell based language that is all about patterns. No Haskell or music experience needed to learn, just an interest in making noise!
-* __Interest:__ [@zzsnzmn](https://twitter.com/zzsnzmn) [@runarorama](https://twitter.com/runarorama) [@masonoise](https://twitter.com/masonoise) [@dave_yarwood] 
+* __Interest:__ [@zzsnzmn](https://twitter.com/zzsnzmn) [@runarorama](https://twitter.com/runarorama) [@masonoise](https://twitter.com/masonoise) [@dave_yarwood] [@philip_with1l](https://twitter.com/philip_with1l)
 
 ### Future of Programming Environments
 
