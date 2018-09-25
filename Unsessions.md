@@ -65,7 +65,7 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 
 * __Hosted by:__ Dave Yarwood / [@dave_yarwood]
 * __Description:__ An unstructured hangout for anyone who programs in Lisp languages (Common Lisp, Scheme, Clojure, Racket, etc.) for fun and/or profit.
-* __Interest:__ [@dave_yarwood]
+* __Interest:__ [@dave_yarwood] [@verdamelt]
 
 [@dave_yarwood]: https://twitter.com/dave_yarwood
 [@runsascoded]: https://twitter.com/runsascoded
