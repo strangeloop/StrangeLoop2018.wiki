@@ -162,7 +162,13 @@ Residential, beautiful homes
 * Fritanga (Nicaraguan) 2208 S Jefferson Ave, St. Louis, MO 63104
 
 ### Soulard
-Beers, Blues, and BBQ…Soulard literally means drunkard in french
+Beers, Blues, and BBQ…Soulard literally means drunkard in French
+
+* Broadway Oyster Bar - Cajun, seafood, music, very rustic - 736 S Broadway, St. Louis, MO 63102
+
+* Beale On Broadway - small bar with blues or R&B music, Cajun appetizers and sandwiches - 701 S Broadway, St. Louis, MO 63102
+
+* BB's Jazz, Blues, and Soups - bar with blues or jazz music, Cajun and American food - 700 S Broadway, St. Louis, MO 63102
 
 * International Tap House-ITAP an international tap house with a taco and pizza joint attached WHAT?
 
