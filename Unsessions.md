@@ -50,7 +50,7 @@ This wiki page is for suggestions for Strange Loop 2018 "Unsessions". On Thursda
 
 * __Hosted by:__ Geoffrey Litt / [@geoffreylitt](https://twitter.com/geoffreylitt)
 * __Description:__ If you're inspired by Bret Victor's essay [Learnable Programming](http://worrydream.com/LearnableProgramming/), this meetup is for you! Let's casually chat about better user interfaces and tools for making programming more productive and enjoyable.
-* __Interest__: [@runarorama](https://twitter.com/runarorama) [@adilakhter](http://twitter.com/adilakhter) @nevinera [@dave_yarwood] [@burrowingdan](https://twitter.com/burrowingdan)
+* __Interest__: [@runarorama](https://twitter.com/runarorama) [@adilakhter](http://twitter.com/adilakhter) @nevinera [@dave_yarwood] [@burrowingdan](https://twitter.com/burrowingdan) [@paulbiggar](https://twitter.com/paulbiggar)
 
 <a name="unison"/>
 
