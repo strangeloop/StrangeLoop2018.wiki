@@ -26,6 +26,7 @@ Feel free to add your own suggestions!
 ## Coffee
 
 * [Blueprint Coffee](https://blueprintcoffee.com/) - Delmar Loop
+* [Catalyst Coffee Bar](http://www.catalystcoffeebar.org/) - 1223 Pine St
 * [Sump Coffee](http://www.sumpcoffee.com/) - 3700 S. Jefferson Ave
 * [Rise Coffee House](http://risecoffeestl.com/) - 4180 Manchester Ave
 * [Comet Coffee](http://cometcoffeestl.com/) - 5708 Oakland Ave
